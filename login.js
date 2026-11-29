@@ -13,7 +13,7 @@ loginBtn.addEventListener("click" , function(e){
     else{
         if(getEmail && getEmail.trim() === email.value.trim() && getPassword && getPassword === password.value.trim()){
             setTimeout(() => {
-                window.location= "home.html"
+                window.location= "index.html"
             }, 1500);}
         else{
             alert("email or password is wrong");
