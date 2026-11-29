@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="icon" type="image/png" href="ECLIPSE.jpg">
+
+
+</head>
+<body>
+    <header class="eclipse-header">
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <span class="brand-name">ECLIPSE</span>
+                <span class="brand-sub">JEWELRY</span>
+            </a>
+            <nav>
+                <ul id="links" class="nav-list">
+                    <li>
+                        <a href="login.html" class="nav-pill">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Login</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="register.html" class="nav-pill">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Register</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <ul id="user-info" class="nav-list">
+                    <li><span id="user" class="welcome-user">Hello, user</span></li>
+                    <li>
+                        <a href="checkout.html" class="nav-pill">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text"><i class="fa-solid fa-bag-shopping checkout-icon"></i>Checkout</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html" class="nav-pill">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Shop</span>
+                        </a>
+                    </li>
+                    <li>
+                        <button type="button" id="logout-btn" class="logout-btn">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Logout</span>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+            </div>  <!--/header-container-->
+    </header> <!--End header--><!---->
+    <section class="home">
+    <div class="container">
+        <div class="products cart-page-products"></div>
+
+        <div id="cart-summary-box" class="cart-summary-box">
+            <div class="summary-total">Total: <span id="cart-total-price">$0</span></div>
+<a href="checkout.html" class="view-all-btn checkout-link-btn">Proceed to Checkout</a>        </div>
+    </div>
+</section>
+<section id="favorites-section" class="favorites-bottom-section">
+    <h2 class="category-row-title">Favorites</h2>
+    <div id="favorites-list" class="cart-items-grid"></div>
+</section>
+    <script src="user.js"></script>
+    <script src="carts.js"></script>
+</body>
+</html>

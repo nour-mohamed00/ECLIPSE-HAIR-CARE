@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | ECLIPSE HAIR CARE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="icon" type="image/png" href="ECLIPSE.jpg">
+
+</head>
+<body>
+    <header class="eclipse-header">
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <span class="brand-name">ECLIPSE</span>
+                <span class="brand-sub">HAIR CARE</span>
+            </a>
+
+            <nav>
+                <ul id="links" class="nav-list">
+                    <li>
+                        <a href="login.html" class="nav-pill">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Login</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="register.html" class="nav-pill">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Register</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <ul id="user-info" class="nav-list">
+                    <li><span id="user" class="welcome-user">Hello, user</span></li>
+                    <li>
+                        <a href="index.html" class="nav-pill">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Shop</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="cartsporduct.html" class="nav-pill">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Cart</span>
+                        </a>
+                    </li>
+                    <li>
+                        <button type="button" id="logout-btn" class="logout-btn">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Logout</span>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="checkout-section">
+        <div class="checkout-grid">
+            <form id="checkout-form" class="checkout-card" novalidate>
+                <h2 class="checkout-title">Shipping &amp; Payment Details</h2>
+
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+                <div class="form-row-2">
+                    <div>
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city" placeholder="City" required>
+                    </div>
+                    <div>
+                        <label for="area">Area / District</label>
+                        <input type="text" id="area" name="area" placeholder="Area" required>
+                    </div>
+                </div>
+
+                <label for="street">Street &amp; Building</label>
+                <input type="text" id="street" name="street" placeholder="Street name, building, floor" required>
+
+                <label for="notes">Order Notes (Optional)</label>
+                <input type="text" id="notes" name="notes" placeholder="Any delivery instructions...">
+
+                <label>Payment Method</label>
+                <div class="payment-options">
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="cod" checked>
+                        <span>Cash on Delivery</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="visa">
+                        <span>Visa Card</span>
+                    </label>
+                </div>
+
+                <div id="visa-details" class="visa-box">
+                    <label for="card-name">Cardholder Name</label>
+                    <input type="text" id="card-name" name="card-name" placeholder="Name on card">
+
+                    <label for="card-number">Card Number</label>
+                    <input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456" maxlength="19">
+
+                    <div class="form-row-2">
+                        <div>
+                            <label for="card-expiry">Expiry Date</label>
+                            <input type="text" id="card-expiry" name="card-expiry" placeholder="MM/YY" maxlength="5">
+                        </div>
+                        <div>
+                            <label for="card-cvv">CVV</label>
+                            <input type="password" id="card-cvv" name="card-cvv" placeholder="123" maxlength="4">
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="place-order-btn">Place Order</button>
+            </form>
+
+            <aside class="checkout-card">
+                <h2 class="checkout-title">Order Summary</h2>
+                <div id="checkout-items" class="checkout-items-list"></div>
+
+                <div class="checkout-totals">
+                    <div class="total-line">
+                        <span>Subtotal</span>
+                        <span id="sub-total">$0</span>
+                    </div>
+                    <div class="total-line">
+                        <span>Shipping Fee</span>
+                        <span id="shipping-fee">$0</span>
+                    </div>
+                    <div class="total-line grand-total">
+                        <span>Grand Total</span>
+                        <span id="grand-total">$0</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <script src="user.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>

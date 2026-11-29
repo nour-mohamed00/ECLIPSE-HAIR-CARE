@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECLIPSE | HAIR CARE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="icon" type="image/png" href="ECLIPSE.jpg">
+</head>
+<body>
+        <!-- ========== Start Header =========== -->
+    <header class="eclipse-header">     
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <span class="brand-name">ECLIPSE</span>
+                <span class="brand-sub">HAIR CARE</span>
+            </a>
+            <nav>
+                <ul id="links" class="nav-list">
+                    <li>
+                        <a href="login.html" class="nav-pill">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Login</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="register.html" class="nav-pill">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Register</span>
+                        </a>
+                    </li>
+                </ul>
+                <ul id="user-info" class="nav-list">
+                    <li><span id="user" class="welcome-user">Hello, user</span></li>
+                    <li>
+                        <a href="cartsporduct.html#favorites-section" class="nav-pill fav-nav-btn">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text"><i class="fa-solid fa-heart fav"></i></i></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="checkout.html" class="nav-pill">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text"><i class="fa-solid fa-bag-shopping checkout-icon"></i>Checkout</span>
+                        </a>
+                    </li>
+                    <li class="cart-wrapper">
+                        <button type="button" id="cart-toggle" class="pill-link cart-btn" aria-label="Shopping Cart">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text cart-inner">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                <span id="cart-count" class="cart-badge"></span>
+                            </span>
+                        </button>
+                        <div id="cart-dropdwon" class="cart-dropdown">
+                            <div id="cart-item" class="cart-items"></div>  <!--/  -->
+                            <div class="cart-footer">
+                                <a href="cartsporduct.html" class="view-all-btn">View All Products</a>
+                            </div>  <!--/cart-footer  -->
+                        </div>  <!--/cart-dropdown  -->
+                    </li>
+                    <li>
+                        <button type="button" id="logout-btn" class="logout-btn">
+                            <span class="wave-circle"></span>
+                            <span class="pill-text">Logout</span>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>  <!-- /header-container -->
+    </header>   <!-- /header -->
+    <!-- ========== products =========== -->
+    <section class="home">
+        <div class="container">
+            <div class="filter-bar">
+                <input type="text" id="search-input" placeholder="Search products...">
+                <div class="custom-select" id="category-filter-dropdown" data-value="all">
+                    <button type="button" class="custom-select-trigger" id="category-filter-btn" aria-expanded="false">
+                        <span class="custom-select-label">All Categories</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <ul class="custom-select-menu" id="category-filter-menu" role="listbox">
+                        <li class="custom-select-option selected" data-value="all">All Categories</li>
+                        <li class="custom-select-option" data-value="Shampoo">Shampoo</li>
+                        <li class="custom-select-option" data-value="Dry Shampoo">Dry Shampoo</li>
+                        <li class="custom-select-option" data-value="Scalp Scrub & Detox">Scalp Scrub &amp; Detox</li>
+                        <li class="custom-select-option" data-value="Conditioner">Conditioner</li>
+                        <li class="custom-select-option" data-value="Hair Cream Bath & Mask">Hair Cream Bath &amp; Mask</li>
+                        <li class="custom-select-option" data-value="Leave-In & Oil Replacement">Leave-In &amp; Oil Replacement</li>
+                        <li class="custom-select-option" data-value="Hair Creams">Hair Creams</li>
+                        <li class="custom-select-option" data-value="Natural Oils">Natural Oils</li>
+                        <li class="custom-select-option" data-value="Serums">Serums</li>
+                        <li class="custom-select-option" data-value="Ampoules & Natural Herbs">Ampoules &amp; Natural Herbs</li>
+                        <li class="custom-select-option" data-value="Dye & Color Care">Dye &amp; Color Care</li>
+                        <li class="custom-select-option" data-value="Assortment">Assortment</li>
+                    </ul>
+                </div>  <!--/custom-select  -->
+            </div>  <!--/filter-bar  -->
+            <div class="products">
+                <!-- 1. Shampoo -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Shampoo</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="1" data-category="Shampoo" data-title="Pure Volume Shampoo" data-price="18" data-desc="Gentle daily shampoo for clean roots and soft volume." data-img="images/shampoo-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Pure Volume Shampoo.jpg" alt="Pure Volume Shampoo" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Pure Volume Shampoo</h2>
+                                    <p>Gentle daily shampoo for clean roots and soft volume.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$18</span>
+                                    </div>  <!--/product-meta  -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(1)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="1" onclick="toggleFavorite(1)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/ product-item -->
+                        <div class="product-item" data-id="2" data-category="Shampoo" data-title="Rosemary Mint Shampoo" data-price="20" data-desc="Refreshing herbal cleanse for balanced scalp care." data-img="images/shampoo-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Rosemary Mint Shampoo.jpg" alt="Rosemary Mint Shampoo" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Rosemary Mint Shampoo</h2>
+                                    <p>Refreshing herbal cleanse for balanced scalp care.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$20</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(2)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="2" onclick="toggleFavorite(2)"></i>
+                                </div>  <!--/product-item-action-->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="3" data-category="Shampoo" data-title="Pearl Silk Shampoo" data-price="22" data-desc="Smooth cleansing wash that leaves hair soft and shiny." data-img="images/shampoo-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Pearl Silk Shampoo.jpg" alt="Pearl Silk Shampoo" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Pearl Silk Shampoo</h2>
+                                    <p>Smooth cleansing wash that leaves hair soft and shiny.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$22</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(3)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="3" onclick="toggleFavorite(3)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="4" data-category="Shampoo" data-title="Clarifying Glow Shampoo" data-price="19" data-desc="Removes buildup while keeping hair light and manageable." data-img="images/shampoo-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Clarifying Glow Shampoo.jpg" alt="Clarifying Glow Shampoo" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Clarifying Glow Shampoo</h2>
+                                    <p>Removes buildup while keeping hair light and manageable.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$19</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(4)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="4" onclick="toggleFavorite(4)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="5" data-category="Shampoo" data-title="Herbal Shine Shampoo" data-price="21" data-desc="Softening wash for everyday radiance and care." data-img="images/shampoo-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Herbal Shine Shampoo.jpg" alt="Herbal Shine Shampoo" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Herbal Shine Shampoo</h2>
+                                    <p>Softening wash for everyday radiance and care.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$21</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(5)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="5" onclick="toggleFavorite(5)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+
+                <!-- 2. Dry Shampoo -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Dry Shampoo</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="6" data-category="Dry Shampoo" data-title="Cloud Fresh Dry Shampoo" data-price="17" data-desc="Absorbs excess oil between washes with zero heavy residue." data-img="images/dry-shampoo-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Cloud Fresh Dry Shampoo.jpg" alt="Cloud Fresh Dry Shampoo" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Cloud Fresh Dry Shampoo</h2>
+                                    <p>Absorbs excess oil between washes with zero heavy residue.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$17</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(6)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="6" onclick="toggleFavorite(6)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="7" data-category="Dry Shampoo" data-title="Midnight Mist Dry Shampoo" data-price="19" data-desc="Dark-friendly formula that refreshes roots in seconds." data-img="images/dry-shampoo-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Midnight Mist Dry Shampoo.jpg" alt="Midnight Mist Dry Shampoo" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Midnight Mist Dry Shampoo</h2>
+                                    <p>Dark-friendly formula that refreshes roots in seconds.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$19</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(7)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="7" onclick="toggleFavorite(7)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="8" data-category="Dry Shampoo" data-title="Botanical Lift Dry Shampoo" data-price="18" data-desc="Instant root lift and crisp freshness on busy days." data-img="images/dry-shampoo-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Botanical Lift Dry Shampoo.jpg" alt="Botanical Lift Dry Shampoo" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Botanical Lift Dry Shampoo</h2>
+                                    <p>Instant root lift and crisp freshness on busy days.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$18</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(8)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="8" onclick="toggleFavorite(8)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="9" data-category="Dry Shampoo" data-title="Pure Breeze Dry Shampoo" data-price="16" data-desc="Lightweight mist for quick touch-ups anytime." data-img="images/dry-shampoo-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Pure Breeze Dry Shampoo.jpg" alt="Pure Breeze Dry Shampoo" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Pure Breeze Dry Shampoo</h2>
+                                    <p>Lightweight mist for quick touch-ups anytime.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$16</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(9)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="9" onclick="toggleFavorite(9)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="10" data-category="Dry Shampoo" data-title="Velvet Root Refresh" data-price="18" data-desc="Soft dry powder mist for clean, airy hair." data-img="images/dry-shampoo-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Velvet Root Refresh.png" alt="Velvet Root Refresh" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Velvet Root Refresh</h2>
+                                    <p>Soft dry powder mist for clean, airy hair.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$18</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(10)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="10" onclick="toggleFavorite(10)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+
+                <!-- 3. Scalp Scrub & Detox -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Scalp Scrub &amp; Detox</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="11" data-category="Scalp Scrub & Detox" data-title="Sea Salt Scalp Scrub" data-price="24" data-desc="Exfoliates flakes and buildup for a clean scalp base." data-img="images/scalp-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Sea Salt Scalp Scrub.jpg" alt="Sea Salt Scalp Scrub" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Sea Salt Scalp Scrub</h2>
+                                    <p>Exfoliates flakes and buildup for a clean scalp base.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$24</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(11)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="11" onclick="toggleFavorite(11)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="12" data-category="Scalp Scrub & Detox" data-title="Charcoal Detox Tonic" data-price="26" data-desc="Purifies congested roots and balances scalp comfort." data-img="images/scalp-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="semi di lino scrub.jpg" alt="Charcoal Detox Tonic" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>semi di lino scrub</h2>
+                                    <p>Purifies congested roots and balances scalp comfort.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$26</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(12)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="12" onclick="toggleFavorite(12)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="13" data-category="Scalp Scrub & Detox" data-title="Tea Tree Scalp Reset" data-price="23" data-desc="Soothing exfoliating treatment for a fresh scalp." data-img="images/scalp-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Tea Tree Scalp Reset.jpg" alt="Tea Tree Scalp Reset" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Tea Tree Scalp Reset</h2>
+                                    <p>Soothing exfoliating treatment for a fresh scalp.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$23</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(13)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="13" onclick="toggleFavorite(13)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="14" data-category="Scalp Scrub & Detox" data-title="Sugar Polish Scalp Detox" data-price="22" data-desc="Fine sugar scrub that polishes and renews the scalp." data-img="images/scalp-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Sugar Polish Scalp Detox.jpg" alt="Sugar Polish Scalp Detox" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Sugar Polish Scalp Detox</h2>
+                                    <p>Fine sugar scrub that polishes and renews the scalp.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$22</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(14)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="14" onclick="toggleFavorite(14)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="15" data-category="Scalp Scrub & Detox" data-title="Mint Clay Scalp Purifier" data-price="25" data-desc="Deep root detox clay for a clean, light feel." data-img="images/scalp-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Mint Clay Scalp Purifier.jpg" alt="Mint Clay Scalp Purifier" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Mint Clay Scalp Purifier</h2>
+                                    <p>Deep root detox clay for a clean, light feel.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$25</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(15)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="15" onclick="toggleFavorite(15)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+
+                <!-- 4. Conditioner -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Conditioner</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="16" data-category="Conditioner" data-title="Velvet Slip Conditioner" data-price="19" data-desc="Smooths tangles and softens strands after washing." data-img="images/conditioner-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Velvet Slip Conditioner.jpg" alt="Velvet Slip Conditioner" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Velvet Slip Conditioner</h2>
+                                    <p>Smooths tangles and softens strands after washing.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$19</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(16)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="16" onclick="toggleFavorite(16)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="17" data-category="Conditioner" data-title="Pearl Hydration Conditioner" data-price="21" data-desc="Lightweight moisture for silky, easy-to-comb hair." data-img="images/conditioner-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Pearl Hydration Conditioner.jpg" alt="Pearl Hydration Conditioner" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Pearl Hydration Conditioner</h2>
+                                    <p>Lightweight moisture for silky, easy-to-comb hair.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$21</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(17)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="17" onclick="toggleFavorite(17)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="18" data-category="Conditioner" data-title="Eclipse Shine Conditioner" data-price="22" data-desc="Adds soft luster and frizz control to lengths." data-img="images/conditioner-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Eclipse Shine Conditioner.jpg" alt="Eclipse Shine Conditioner" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Eclipse Shine Conditioner</h2>
+                                    <p>Adds soft luster and frizz control to lengths.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$22</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(18)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="18" onclick="toggleFavorite(18)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="19" data-category="Conditioner" data-title="Honey Oat Conditioner" data-price="20" data-desc="Nourishing daily rinse for dry, brittle ends." data-img="images/conditioner-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Honey Oat Conditioner.jpg" alt="Honey Oat Conditioner" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Honey Oat Conditioner</h2>
+                                    <p>Nourishing daily rinse for dry, brittle ends.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$20</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(19)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="19" onclick="toggleFavorite(19)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="20" data-category="Conditioner" data-title="Silk Dew Conditioner" data-price="21" data-desc="Softening conditioner for smooth, manageable strands." data-img="images/conditioner-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Silk Dew Conditioner.jpg" alt="Silk Dew Conditioner" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Silk Dew Conditioner</h2>
+                                    <p>Softening conditioner for smooth, manageable strands.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$21</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(20)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="20" onclick="toggleFavorite(20)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+
+                <!-- 5. Hair Cream Bath & Mask -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Hair Cream Bath &amp; Mask</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="21" data-category="Hair Cream Bath & Mask" data-title="Deep Repair Hair Mask" data-price="27" data-desc="Intensive weekly mask for dry, stressed hair lengths." data-img="images/mask-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Deep Repair Hair Mask.jpg" alt="Deep Repair Hair Mask" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Deep Repair Hair Mask</h2>
+                                    <p>Intensive weekly mask for dry, stressed hair lengths.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$27</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(21)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="21" onclick="toggleFavorite(21)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="22" data-category="Hair Cream Bath & Mask" data-title="Argan Cream Bath" data-price="29" data-desc="Rich steam-friendly cream bath for deep softness." data-img="images/mask-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Argan Cream Bath.jpg" alt="Argan Cream Bath" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Argan Cream Bath</h2>
+                                    <p>Rich steam-friendly cream bath for deep softness.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$29</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(22)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="22" onclick="toggleFavorite(22)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="23" data-category="Hair Cream Bath & Mask" data-title="Keratin Silk Mask" data-price="28" data-desc="Smoothing mask that restores shine and elasticity." data-img="images/mask-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Keratin Silk Mask.jpg" alt="Keratin Silk Mask" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Keratin Silk Mask</h2>
+                                    <p>Smoothing mask that restores shine and elasticity.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$28</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(23)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="23" onclick="toggleFavorite(23)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="24" data-category="Hair Cream Bath & Mask" data-title="Shea Butter Hair Bath" data-price="26" data-desc="Creamy treatment for thirsty curls and waves." data-img="images/mask-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Shea Butter Hair Bath.jpg" alt="Shea Butter Hair Bath" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Shea Butter Hair Bath</h2>
+                                    <p>Creamy treatment for thirsty curls and waves.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$26</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(24)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="24" onclick="toggleFavorite(24)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="25" data-category="Hair Cream Bath & Mask" data-title="Botanical Nourish Mask" data-price="25" data-desc="Revitalizing cream mask for dull, tired strands." data-img="images/mask-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Botanical Nourish Mask.jpg" alt="Botanical Nourish Mask" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Botanical Nourish Mask</h2>
+                                    <p>Revitalizing cream mask for dull, tired strands.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$25</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(25)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="25" onclick="toggleFavorite(25)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+
+                <!-- 6. Leave-In & Oil Replacement -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Leave-In &amp; Oil Replacement</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="26" data-category="Leave-In & Oil Replacement" data-title="Silk Oil Replacement" data-price="21" data-desc="Lightweight oil replacement for daily frizz control." data-img="images/leavein-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Silk Oil Replacement.jpg" alt="Silk Oil Replacement" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Silk Oil Replacement</h2>
+                                    <p>Lightweight oil replacement for daily frizz control.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$21</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(26)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="26" onclick="toggleFavorite(26)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="27" data-category="Leave-In & Oil Replacement" data-title="Almond Leave-In Lotion" data-price="20" data-desc="Detangles damp hair and keeps ends supple all day." data-img="images/leavein-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Almond Leave-In Lotion.jpg" alt="Almond Leave-In Lotion" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Almond Leave-In Lotion</h2>
+                                    <p>Detangles damp hair and keeps ends supple all day.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$20</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(27)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="27" onclick="toggleFavorite(27)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="28" data-category="Leave-In & Oil Replacement" data-title="Coconut Milk Leave-In" data-price="22" data-desc="Softening leave-in milk without weighing hair down." data-img="images/leavein-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Coconut Milk Leave-In.jpg" alt="Coconut Milk Leave-In" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Coconut Milk Leave-In</h2>
+                                    <p>Softening leave-in milk without weighing hair down.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$22</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(28)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="28" onclick="toggleFavorite(28)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="29" data-category="Leave-In & Oil Replacement" data-title="Jojoba Oil Replacement" data-price="23" data-desc="Nourishing replacement for heavy traditional oils." data-img="images/leavein-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Jojoba Oil Replacement.jpg" alt="Jojoba Oil Replacement" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Jojoba Oil Replacement</h2>
+                                    <p>Nourishing replacement for heavy traditional oils.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$23</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(29)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="29" onclick="toggleFavorite(29)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="30" data-category="Leave-In & Oil Replacement" data-title="Velvet Mist Leave-In" data-price="19" data-desc="Easy spray leave-in for quick smoothing and shine." data-img="images/leavein-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Velvet Mist Leave-In.jpg" alt="Velvet Mist Leave-In" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Velvet Mist Leave-In</h2>
+                                    <p>Easy spray leave-in for quick smoothing and shine.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$19</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(30)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="30" onclick="toggleFavorite(30)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+
+                <!-- 7. Hair Creams -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Hair Creams</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="31" data-category="Hair Creams" data-title="Curl Define Hair Cream" data-price="20" data-desc="Shapes soft curls and waves with natural bounce." data-img="images/cream-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Curl Define Hair Cream.jpg" alt="Curl Define Hair Cream" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Curl Define Hair Cream</h2>
+                                    <p>Shapes soft curls and waves with natural bounce.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$20</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(31)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="31" onclick="toggleFavorite(31)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="32" data-category="Hair Creams" data-title="Smooth Styling Cream" data-price="19" data-desc="Tames flyaways and leaves a clean, soft finish." data-img="images/cream-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Smooth Styling Cream.jpg" alt="Smooth Styling Cream" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Smooth Styling Cream</h2>
+                                    <p>Tames flyaways and leaves a clean, soft finish.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$19</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(32)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="32" onclick="toggleFavorite(32)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="33" data-category="Hair Creams" data-title="Rich Moisture Hair Cream" data-price="22" data-desc="Comforting cream for coarse or dry textures." data-img="images/cream-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Rich Moisture Hair Cream.jpg" alt="Rich Moisture Hair Cream" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Rich Moisture Hair Cream</h2>
+                                    <p>Comforting cream for coarse or dry textures.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$22</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(33)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="33" onclick="toggleFavorite(33)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="34" data-category="Hair Creams" data-title="Light Polish Cream" data-price="18" data-desc="Everyday styling cream with zero stiffness." data-img="images/cream-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="curl enhancing smoothie.jpg" alt="Light Polish Cream" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>curl enhancing smoothie</h2>
+                                    <p>Defines curls, controls frizz, and delivers deep, bouncy hydration with a soft, lightweight finish.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$18</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(34)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="34" onclick="toggleFavorite(34)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="35" data-category="Hair Creams" data-title="Aloe Softness Cream" data-price="20" data-desc="Calming cream for gentle daily hair care." data-img="images/cream-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Aloe Softness Cream.jpg" alt="Aloe Softness Cream" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Aloe Softness Cream</h2>
+                                    <p>Calming cream for gentle daily hair care.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$20</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(35)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="35" onclick="toggleFavorite(35)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+
+                <!-- 8. Natural Oils -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Natural Oils</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="36" data-category="Natural Oils" data-title="Cold-Pressed Argan Oil" data-price="25" data-desc="Pure natural oil for scalp massage and strand shine." data-img="images/oil-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Cold-Pressed Argan Oil.jpg" alt="Cold-Pressed Argan Oil" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Cold-Pressed Argan Oil</h2>
+                                    <p>Pure natural oil for scalp massage and strand shine.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$25</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(36)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="36" onclick="toggleFavorite(36)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="37" data-category="Natural Oils" data-title="Rosemary Infusion Oil" data-price="24" data-desc="Herbal-infused oil blend for targeted scalp care." data-img="images/oil-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Rosemary Infusion Oil.jpg" alt="Rosemary Infusion Oil" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Rosemary Infusion Oil</h2>
+                                    <p>Herbal-infused oil blend for targeted scalp care.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$24</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(37)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="37" onclick="toggleFavorite(37)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="38" data-category="Natural Oils" data-title="Golden Jojoba Oil" data-price="23" data-desc="Balanced plant oil for scalp comfort and softness." data-img="images/oil-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Golden Jojoba Oil.jpg" alt="Golden Jojoba Oil" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Golden Jojoba Oil</h2>
+                                    <p>Balanced plant oil for scalp comfort and softness.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$23</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(38)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="38" onclick="toggleFavorite(38)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="39" data-category="Natural Oils" data-title="Sweet Almond Hair Oil" data-price="20" data-desc="Gentle natural oil for pre-wash oiling routines." data-img="images/oil-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Sweet Almond Hair Oil.jpg" alt="Sweet Almond Hair Oil" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Sweet Almond Hair Oil</h2>
+                                    <p>Gentle natural oil for pre-wash oiling routines.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$20</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(39)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="39" onclick="toggleFavorite(39)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="40" data-category="Natural Oils" data-title="Sesame &amp; Black Seed Oil" data-price="26" data-desc="Rich traditional oil blend for deep root care." data-img="images/oil-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Sesame Black Seed Oil.jpg" alt="Sesame &amp; Black Seed Oil" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Sesame &amp; Black Seed Oil</h2>
+                                    <p>Rich traditional oil blend for deep root care.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$26</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(40)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="40" onclick="toggleFavorite(40)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+
+                <!-- 9. Serums -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Serums</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="41" data-category="Serums" data-title="Glossy Ends Serum" data-price="24" data-desc="Smooths split-looking ends and adds mirror shine." data-img="images/serum-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Glossy Ends Serum.jpg" alt="Glossy Ends Serum" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Glossy Ends Serum</h2>
+                                    <p>Smooths split-looking ends and adds mirror shine.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$24</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(41)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="41" onclick="toggleFavorite(41)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="42" data-category="Serums" data-title="Scalp Renewal Serum" data-price="28" data-desc="Targeted drop serum for fresh, balanced roots." data-img="images/serum-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Scalp Renewal Serum.jpg" alt="Scalp Renewal Serum" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Scalp Renewal Serum</h2>
+                                    <p>Targeted drop serum for fresh, balanced roots.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$28</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(42)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="42" onclick="toggleFavorite(42)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="43" data-category="Serums" data-title="Frizz Shield Serum" data-price="22" data-desc="Lightweight serum that calms humidity frizz." data-img="images/serum-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Frizz Shield Serum.jpg" alt="Frizz Shield Serum" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Frizz Shield Serum</h2>
+                                    <p>Lightweight serum that calms humidity frizz.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$22</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(43)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="43" onclick="toggleFavorite(43)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="44" data-category="Serums" data-title="Peptide Density Serum" data-price="30" data-desc="Concentrated serum for fuller-looking hair." data-img="images/serum-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Peptide Density Serum.jpg" alt="Peptide Density Serum" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Peptide Density Serum</h2>
+                                    <p>Concentrated serum for fuller-looking hair.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$30</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(44)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="44" onclick="toggleFavorite(44)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="45" data-category="Serums" data-title="Crystal Silk Serum" data-price="23" data-desc="Silky finishing drops for soft touchable hair." data-img="images/serum-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Crystal Silk Serum.jpg" alt="Crystal Silk Serum" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Crystal Silk Serum</h2>
+                                    <p>Silky finishing drops for soft touchable hair.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$23</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(45)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="45" onclick="toggleFavorite(45)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+
+                <!-- 10. Ampoules & Natural Herbs -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Ampoules &amp; Natural Herbs</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="46" data-category="Ampoules & Natural Herbs" data-title="Herbal Root Ampoules" data-price="29" data-desc="Single-dose herbal ampoules for intensive root care." data-img="images/herb-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Herbal Root Ampoules.jpg" alt="Herbal Root Ampoules" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Herbal Root Ampoules</h2>
+                                    <p>Single-dose herbal ampoules for intensive root care.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$29</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(46)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="46" onclick="toggleFavorite(46)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="47" data-category="Ampoules & Natural Herbs" data-title="Amla &amp; Shikakai Blend" data-price="22" data-desc="Traditional botanical herbs for strength and shine." data-img="images/herb-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Amla Shikakai Blend.jpg" alt="Amla &amp; Shikakai Blend" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Amla &amp; Shikakai Blend</h2>
+                                    <p>Traditional botanical herbs for strength and shine.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$22</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(47)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="47" onclick="toggleFavorite(47)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="48" data-category="Ampoules & Natural Herbs" data-title="Fenugreek &amp; Horsetail Tonic" data-price="25" data-desc="Herbal extract ampoules for resilient hair care." data-img="images/herb-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Fenugreek Horsetail Tonic.jpg" alt="Fenugreek &amp; Horsetail Tonic" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Fenugreek &amp; Horsetail Tonic</h2>
+                                    <p>Herbal extract ampoules for resilient hair care.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$25</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(48)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="48" onclick="toggleFavorite(48)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="49" data-category="Ampoules & Natural Herbs" data-title="Lavender &amp; Clove Infusion" data-price="24" data-desc="Aromatic botanical ampoules for scalp relaxation." data-img="images/herb-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Lavender Clove Infusion.jpg" alt="Lavender &amp; Clove Infusion" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Lavender &amp; Clove Infusion</h2>
+                                    <p>Aromatic botanical ampoules for scalp relaxation.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$24</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(49)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="49" onclick="toggleFavorite(49)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="50" data-category="Ampoules & Natural Herbs" data-title="Pure Herbal Rinse Pack" data-price="21" data-desc="Natural leaf and seed blend for herbal hair rinses." data-img="images/herb-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Pure Herbal Rinse Pack.jpg" alt="Pure Herbal Rinse Pack" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Pure Herbal Rinse Pack</h2>
+                                    <p>Natural leaf and seed blend for herbal hair rinses.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$21</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(50)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="50" onclick="toggleFavorite(50)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+
+                <!-- 11. Dye & Color Care -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Dye &amp; Color Care</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="51" data-category="Dye & Color Care" data-title="Color Lock Gloss Dye" data-price="26" data-desc="Vibrant ammonia-gentle hair color with glossy finish." data-img="images/dye-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Color Lock Gloss Dye.jpg" alt="Color Lock Gloss Dye" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Color Lock Gloss Dye</h2>
+                                    <p>Vibrant ammonia-gentle hair color with glossy finish.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$26</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(51)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="51" onclick="toggleFavorite(51)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="52" data-category="Dye & Color Care" data-title="Color Protect Shampoo" data-price="21" data-desc="Helps preserve color vibrancy and reduce fading." data-img="images/dye-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Color Protect Shampoo.jpg" alt="Color Protect Shampoo" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Color Protect Shampoo</h2>
+                                    <p>Helps preserve color vibrancy and reduce fading.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$21</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(52)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="52" onclick="toggleFavorite(52)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="53" data-category="Dye & Color Care" data-title="Radiant Shade Mask" data-price="25" data-desc="Nourishing mask tailored for colored and highlighted hair." data-img="images/dye-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Radiant Shade Mask.jpg" alt="Radiant Shade Mask" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Radiant Shade Mask</h2>
+                                    <p>Nourishing mask tailored for colored and highlighted hair.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$25</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(53)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="53" onclick="toggleFavorite(53)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="54" data-category="Dye & Color Care" data-title="Tone Refresh Balm" data-price="23" data-desc="Revives dull tones and leaves colored hair soft." data-img="images/dye-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Tone Refresh Balm.jpg" alt="Tone Refresh Balm" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Tone Refresh Balm</h2>
+                                    <p>Revives dull tones and leaves colored hair soft.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$23</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(54)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="54" onclick="toggleFavorite(54)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="55" data-category="Dye & Color Care" data-title="Color Seal Serum" data-price="24" data-desc="Seals cuticles and boosts shine on dyed strands." data-img="images/dye-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Color Seal Serum.jpg" alt="Color Seal Serum" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Color Seal Serum</h2>
+                                    <p>Seals cuticles and boosts shine on dyed strands.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$24</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(55)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="55" onclick="toggleFavorite(55)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+
+                <!-- 12. Assortment -->
+                <div class="category-row-group">
+                    <h2 class="category-row-title">Assortment</h2>
+                    <div class="category-row-cards">
+                        <div class="product-item" data-id="56" data-category="Assortment" data-title="Complete Wash &amp; Care Set" data-price="45" data-desc="Curated bundle of shampoo, conditioner, and hair mask." data-img="images/set-1.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Complete Wash Care Set.jpg" alt="Complete Wash &amp; Care Set" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Complete Wash &amp; Care Set</h2>
+                                    <p>Curated bundle of shampoo, conditioner, and hair mask.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$45</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(56)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="56" onclick="toggleFavorite(56)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="57" data-category="Assortment" data-title="Scalp &amp; Oil Ritual Kit" data-price="48" data-desc="Scalp detox paired with natural oil and serum." data-img="images/set-2.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Scalp Oil Ritual Kit.jpg" alt="Scalp &amp; Oil Ritual Kit" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Scalp &amp; Oil Ritual Kit</h2>
+                                    <p>Scalp detox paired with natural oil and serum.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$48</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(57)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="57" onclick="toggleFavorite(57)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="58" data-category="Assortment" data-title="Travel Hair Care Duo" data-price="32" data-desc="Compact travel essentials for clean, soft hair on trips." data-img="images/set-3.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Travel Hair Care Duo.jpg" alt="Travel Hair Care Duo" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Travel Hair Care Duo</h2>
+                                    <p>Compact travel essentials for clean, soft hair on trips.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$32</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(58)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="58" onclick="toggleFavorite(58)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="59" data-category="Assortment" data-title="Herbal Routine Collection" data-price="50" data-desc="Botanical oil, herbal ampoules, and nourishing cream." data-img="images/set-4.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Herbal Routine Collection.jpg" alt="Herbal Routine Collection" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Herbal Routine Collection</h2>
+                                    <p>Botanical oil, herbal ampoules, and nourishing cream.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$50</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(59)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="59" onclick="toggleFavorite(59)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                        <div class="product-item" data-id="60" data-category="Assortment" data-title="Daily Smoothness Box" data-price="42" data-desc="Leave-in lotion, styling cream, and shine serum." data-img="images/set-5.jpg">
+                            <span class="card-diagonal-bg"></span>
+                            <div class="product-card-content">
+                                <img src="Daily Smoothness Box.jpg" alt="Daily Smoothness Box" class="product-item-img">
+                                <div class="product-item-desc">
+                                    <h2>Daily Smoothness Box</h2>
+                                    <p>Leave-in lotion, styling cream, and shine serum.</p>
+                                    <div class="product-meta">
+                                        <span class="product-price">$42</span>
+                                    </div>  <!--/ product-meta -->
+                                </div>  <!--/product-item-desc  -->
+                                <div class="product-item-action">
+                                    <button type="button" class="add-to-cart" onclick="addToCart(60)">Add To Cart</button>
+                                    <i class="fa-solid fa-heart fav" data-fav-id="60" onclick="toggleFavorite(60)"></i>
+                                </div>  <!--/product-item-action  -->
+                            </div>  <!--/product-card-content  -->
+                        </div>  <!--/product-item  -->
+                    </div>  <!--/category-row-cards  -->
+                </div>  <!--/category-row-group  -->
+            </div>  <!--/products  -->
+        </div>  <!--/container  -->
+    </section>
+    <footer class="eclipse-footer">
+        <div class="footer-container">
+            <div class="footer-brand-col">
+                <a href="index.html" class="brand">
+                    <span class="brand-name">ECLIPSE</span>
+                    <span class="brand-sub">HAIR CARE</span>
+                </a>
+                <p class="footer-tagline">
+                    Gentle everyday hair care essentials crafted for healthy roots, soft hydration, and natural shine.
+                </p>
+            </div>  <!--/footer-brand-col  -->
+            <div class="footer-links-col">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Shop</a></li>
+                    <li><a href="cartsporduct.html">Cart &amp; Favorites</a></li>
+                    <li><a href="checkout.html">Checkout</a></li>
+                </ul>
+            </div>  <!--/footer-links-col  -->
+            <div class="footer-links-col">
+                <h3 class="footer-heading">Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Shampoo &amp; Conditioner</a></li>
+                    <li><a href="index.html">Natural Oils &amp; Serums</a></li>
+                    <li><a href="index.html">Masks &amp; Creams</a></li>
+                </ul>
+            </div>  <!--/footer-links-col  -->
+            <div class="footer-social-col">
+            <h3 class="footer-heading">Follow Us</h3>
+            <div class="footer-social-links">
+                <a href="#" aria-label="Facebook" class="social-icon-btn">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="#" aria-label="Instagram" class="social-icon-btn">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#" aria-label="WhatsApp" class="social-icon-btn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>  <!--/footer-social-links  -->
+        </div>  <!--/footer-social-col  -->
+        </div>  <!--/footer-container  -->
+        <div class="footer-bottom">
+            <span>© 2026 ECLIPSE HAIR CARE. All rights reserved.</span>
+        </div>  <!--/footer-bottom  -->
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
